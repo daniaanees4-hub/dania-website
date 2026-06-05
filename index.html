@@ -1,3 +1,44 @@
+html id="e9q4tw"
+<!-- HERO SECTION WITHOUT IMAGE -->
+
+<section class="hero">
+
+<div class="hero-container no-image">
+
+<div class="hero-text centered">
+
+<h4>Global Youth Leadership • Diplomacy • Advocacy</h4>
+
+<h1>Dania Anees</h1>
+
+<h2>
+Youth Leadership & International Affairs Representative
+</h2>
+
+<p>
+Dania Anees is a globally minded youth leader, diplomacy enthusiast, and emerging changemaker passionate about creating meaningful impact through leadership, advocacy, and international collaboration. With experience in Model United Nations, environmental awareness campaigns, youth engagement initiatives, and conference leadership, she has developed strong expertise in public speaking, strategic communication, diplomacy, and project management.
+<br><br>
+Her work reflects a commitment to empowering young voices, promoting sustainable development goals, and building platforms where innovation, leadership, and meaningful dialogue can thrive.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#contact" class="btn btn-primary">
+Contact Me
+</a>
+
+<a href="#projects" class="btn btn-secondary">
+View Projects
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -159,6 +200,55 @@ nav a:hover{
     transform:translateY(-4px);
 }
 
+/* HERO CARD */
+
+.hero-card{
+    background:linear-gradient(145deg,#ffffff,#f2f5ff);
+    border-radius:var(--radius);
+    padding:40px;
+    box-shadow:var(--shadow);
+    position:relative;
+    overflow:hidden;
+}
+
+.hero-card::before{
+    content:'';
+    position:absolute;
+    width:220px;
+    height:220px;
+    background:var(--pink);
+    border-radius:50%;
+    top:-60px;
+    right:-60px;
+    opacity:0.6;
+}
+
+.hero-card::after{
+    content:'';
+    position:absolute;
+    width:180px;
+    height:180px;
+    background:var(--mint);
+    border-radius:50%;
+    bottom:-60px;
+    left:-60px;
+    opacity:0.7;
+}
+
+.hero-card-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero-card h3{
+    margin-bottom:18px;
+    font-size:1.4rem;
+}
+
+.hero-card p{
+    color:var(--muted);
+}
+
 /* SECTIONS */
 
 section{
@@ -201,6 +291,16 @@ section{
     border-radius:var(--radius);
     padding:35px;
     box-shadow:var(--shadow);
+    transition:0.3s;
+}
+
+.education-card:hover{
+    transform:translateY(-6px);
+}
+
+.education-card h3{
+    color:var(--primary);
+    margin-bottom:10px;
 }
 
 /* SKILLS */
@@ -217,6 +317,15 @@ section{
     padding:14px 24px;
     border-radius:999px;
     box-shadow:var(--shadow);
+    color:var(--text);
+    font-weight:500;
+    transition:0.3s;
+}
+
+.skill:hover{
+    transform:translateY(-5px);
+    background:var(--primary);
+    color:white;
 }
 
 /* CARDS */
@@ -232,6 +341,26 @@ section{
     padding:35px;
     border-radius:var(--radius);
     box-shadow:var(--shadow);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin-bottom:12px;
+    color:var(--primary);
+}
+
+.card p{
+    color:var(--muted);
+}
+
+/* PROJECTS */
+
+.project-card{
+    background:linear-gradient(145deg,#ffffff,#f7f8ff);
 }
 
 /* CONTACT */
@@ -242,6 +371,12 @@ section{
     padding:60px;
     border-radius:var(--radius);
     box-shadow:var(--shadow);
+}
+
+.contact-box a{
+    color:var(--primary);
+    text-decoration:none;
+    font-weight:600;
 }
 
 .contact-links{
@@ -292,7 +427,9 @@ nav ul{
 <body>
 
 <header>
+
 <nav>
+
 <div class="logo">Dania Anees</div>
 
 <ul>
@@ -303,102 +440,375 @@ nav ul{
 <li><a href="#skills">Skills</a></li>
 <li><a href="#contact">Contact</a></li>
 </ul>
+
 </nav>
+
 </header>
 
 <!-- HERO -->
+
 <section class="hero">
+
 <div class="hero-container">
 
 <div class="hero-text">
 
 <h1>Dania Anees</h1>
 
-<h2>Youth Leadership • Diplomacy • Advocacy</h2>
+<h2>
+Youth Leadership Strategist • Global Affairs Representative • Diplomacy & Advocacy Professional
+</h2>
 
 <p>
-Global youth leader focused on diplomacy, advocacy, MUN leadership, and sustainability initiatives.
+Dania Anees is a globally driven youth leader and emerging diplomacy professional
+passionate about creating impact through leadership, international collaboration,
+public speaking, environmental advocacy, and youth empowerment initiatives.
+With experience leading Model United Nations conferences, directing youth campaigns,
+and representing Pakistan in international initiatives, she combines strategic thinking,
+communication excellence, and creative leadership to inspire meaningful change.
+Her work focuses on empowering young voices, advancing sustainable development,
+promoting gender equality, and building platforms that encourage innovation,
+cross-cultural dialogue, and global cooperation. Through leadership roles across
+multiple organizations, Dania has demonstrated strong capabilities in team management,
+project execution, diplomacy, event leadership, and advocacy-driven communication.
 </p>
 
 <div class="hero-buttons">
-<a href="#contact" class="btn btn-primary">Contact Me</a>
-<a href="#projects" class="btn btn-secondary">View Projects</a>
-</div>
+
+<a href="#contact" class="btn btn-primary">
+Contact Me
+</a>
+
+<a href="#projects" class="btn btn-secondary">
+Explore My Work
+</a>
 
 </div>
 
 </div>
+
+<div class="hero-card">
+
+<div class="hero-card-content">
+
+<h3>Professional Overview</h3>
+
+<p>
+Founder, conference leader, public speaker, youth diplomat,
+and sustainability advocate with experience managing
+international youth initiatives, leading large teams,
+coordinating conferences, and building impactful projects
+focused on diplomacy, advocacy, and social development.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
 </section>
 
 <!-- ABOUT -->
+
 <section id="about">
+
 <div class="container">
+
 <h2 class="section-title">About Me</h2>
+
+<p class="section-sub">
+A passionate youth leader dedicated to impact, diplomacy, and global collaboration.
+</p>
+
 <div class="about-box">
-<p>Globally minded youth leader focused on diplomacy, sustainability, and youth empowerment.</p>
+
+<p>
+I am a globally minded youth leader from Pakistan with a strong passion for diplomacy,
+international affairs, advocacy, sustainability, and youth empowerment.
+My journey has been shaped by leadership experiences in Model United Nations,
+international campaigns, environmental initiatives, and youth-driven organizations.
+Over the years, I have worked on projects focused on climate awareness,
+gender equality, public engagement, and educational leadership while continuously
+building skills in communication, negotiation, strategic planning, and teamwork.
+I believe in creating spaces where young people are empowered to lead,
+innovate, and contribute to meaningful global conversations.
+My mission is to inspire positive change through leadership, collaboration,
+and impactful community-driven initiatives.
+</p>
+
 </div>
+
 </div>
+
 </section>
 
 <!-- EDUCATION -->
+
 <section id="education">
+
 <div class="container">
+
 <h2 class="section-title">Education</h2>
+
+<p class="section-sub">
+Academic background and educational development.
+</p>
+
 <div class="education-card">
+
 <h3>Cambridge O Levels</h3>
-<p>Academic focus on leadership, communication, and analytical development.</p>
+
+<p>
+Completed Cambridge O Levels with focus on academic growth,
+critical thinking, communication, and analytical development.
+Actively participated in leadership programs, youth initiatives,
+conference management, and extracurricular activities alongside academics.
+</p>
+
 </div>
+
 </div>
+
 </section>
 
 <!-- EXPERIENCE -->
+
 <section id="experience">
+
 <div class="container">
-<h2 class="section-title">Experience</h2>
+
+<h2 class="section-title">Leadership & Experience</h2>
+
+<p class="section-sub">
+Professional leadership journey across diplomacy, advocacy, and youth initiatives.
+</p>
+
 <div class="grid">
-<div class="card">MUN Leadership Roles</div>
-<div class="card">Conference Management</div>
-<div class="card">Youth Advocacy Projects</div>
+
+<div class="card">
+
+<h3>Founder & President — Global Horizon Model United Nations</h3>
+
+<p>
+Established and led a youth-driven organization focused on diplomacy,
+leadership development, and entrepreneurship. Recruited and managed
+a team of over 60 members while overseeing strategic growth,
+conference planning, partnerships, and outreach campaigns.
+Led organizational operations with a strong emphasis on innovation,
+collaboration, and impactful youth engagement.
+</p>
+
 </div>
+
+<div class="card">
+
+<h3>Secretary-General — DMUN INNOVA</h3>
+
+<p>
+Directed the planning and execution of a major Model United Nations
+conference involving more than 500 delegates and multiple departments.
+Supervised logistics, finance, academics, and marketing teams while
+ensuring smooth coordination among executive members and partners.
+Represented the conference externally and maintained high academic
+and organizational standards throughout the event process.
+</p>
+
 </div>
+
+<div class="card">
+
+<h3>Country Ambassador — The Gaia Initiative</h3>
+
+<p>
+Represented Pakistan in an international environmental initiative
+focused on sustainability and climate awareness. Contributed to
+global outreach campaigns, youth engagement programs, and awareness
+projects related to environmental responsibility and sustainable development.
+Collaborated with international teams to promote impactful environmental action.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Judge Coordinator — EMPOWER</h3>
+
+<p>
+Managed communication and scheduling processes for judges across
+multiple competitive events and conferences. Designed evaluation
+criteria, coordinated logistics, and ensured fair and professional
+judging standards. Strengthened organizational efficiency while
+maintaining smooth collaboration between event teams and judges.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Director General — DMUN Crisis & DMUN Pitch</h3>
+
+<p>
+Led overall conference coordination and supervised organizing teams
+to ensure successful execution of event operations and delegate management.
+Oversaw committee procedures, academic standards, and conference engagement.
+Played a key role in leadership decision-making, crisis management,
+team coordination, and maintaining event quality.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Creative Writer & Content Contributor</h3>
+
+<p>
+Produced original written content focused on creativity,
+storytelling, communication, and audience engagement.
+Developed strong writing and presentation skills while contributing
+to impactful youth-centered content initiatives.
+Strengthened expertise in communication strategy and creative expression.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
 </section>
 
 <!-- PROJECTS -->
+
 <section id="projects">
+
 <div class="container">
-<h2 class="section-title">Projects</h2>
+
+<h2 class="section-title">Projects & Initiatives</h2>
+
+<p class="section-sub">
+Selected projects focused on leadership, sustainability, and youth empowerment.
+</p>
+
 <div class="grid">
-<div class="card">Climate Sustainability</div>
-<div class="card">Gender Equality Initiative</div>
-<div class="card">Youth Diplomacy Programs</div>
+
+<div class="card project-card">
+
+<h3>Climate Sustainability Project</h3>
+
+<p>
+Conducted research and analysis on carbon emissions,
+sustainable practices, and environmental awareness.
+Collaborated with international teams to develop strategies
+promoting sustainability and climate-conscious lifestyles.
+Focused on advocacy, research, and environmental impact initiatives.
+</p>
+
 </div>
+
+<div class="card project-card">
+
+<h3>Gender Equality Initiative</h3>
+
+<p>
+Led youth-centered awareness campaigns and workshops promoting
+SDG 5 — Gender Equality. Coordinated teams and outreach activities
+focused on empowering young girls and encouraging leadership,
+education, and social advocacy through collaborative initiatives.
+</p>
+
 </div>
+
+<div class="card project-card">
+
+<h3>Youth Diplomacy & Conference Leadership</h3>
+
+<p>
+Managed and contributed to international Model United Nations
+conferences, youth diplomacy programs, and leadership initiatives.
+Focused on public speaking, negotiation, debate, and global
+collaboration while helping young leaders engage in meaningful dialogue.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
 </section>
 
 <!-- SKILLS -->
+
 <section id="skills">
+
 <div class="container">
-<h2 class="section-title">Skills</h2>
+
+<h2 class="section-title">Skills & Expertise</h2>
+
+<p class="section-sub">
+Core strengths across leadership, diplomacy, communication, and project execution.
+</p>
+
 <div class="skills-grid">
+
 <div class="skill">Leadership</div>
 <div class="skill">Public Speaking</div>
 <div class="skill">Diplomacy</div>
+<div class="skill">Negotiation</div>
+<div class="skill">Research & Analysis</div>
+<div class="skill">Policy Research</div>
 <div class="skill">Project Management</div>
+<div class="skill">Creative Writing</div>
+<div class="skill">Team Coordination</div>
+<div class="skill">Strategic Planning</div>
+<div class="skill">Cross-Cultural Collaboration</div>
+<div class="skill">Conference Management</div>
+<div class="skill">Youth Advocacy</div>
+<div class="skill">Event Leadership</div>
+<div class="skill">Communication Strategy</div>
+
 </div>
+
 </div>
+
 </section>
 
 <!-- CONTACT -->
+
 <section id="contact">
+
 <div class="container">
 
 <h2 class="section-title">Contact</h2>
 
+<p class="section-sub">
+Let's connect and collaborate on impactful ideas and initiatives.
+</p>
+
 <div class="contact-box">
 
-<p>Email: <a href="mailto:Daniaanees4@gmail.com">Daniaanees4@gmail.com</a></p>
+<h3>Get In Touch</h3>
 
-<p>Instagram: <a href="https://www.instagram.com/_dania_anees?igsh=NDVqbXppNXYwaHU4" target="_blank">@_dania_anees</a></p>
+<br>
+
+<p>
+Email:
+<a href="mailto:Daniaanees4@gmail.com">
+Daniaanees4@gmail.com
+</a>
+</p>
+
+<br>
+
+<p>
+Instagram:
+<a href="https://www.instagram.com/_dania_anees?igsh=NDVqbXppNXYwaHU4" target="_blank">
+@_dania_anees
+</a>
+</p>
+
+<br>
 
 <p>LinkedIn: 
 <a href="https://www.linkedin.com/in/dania-anees-8b78bb376" target="_blank">
@@ -406,9 +816,18 @@ View Profile
 </a>
 </p>
 
+<p>
+MUN CV:
+<a href=" https://share.google/S8w2PyF7HsJDybCq9" target="_blank">
+View CV
+</a>
+</p>
+
 <div class="contact-links">
 
-<a href="mailto:Daniaanees4@gmail.com" class="btn btn-primary">Send Email</a>
+<a href="mailto:Daniaanees4@gmail.com" class="btn btn-primary">
+Send Email
+</a>
 
 <a href="https://www.linkedin.com/in/dania-anees-8b78bb376" target="_blank" class="btn btn-secondary">
 LinkedIn
@@ -419,10 +838,15 @@ LinkedIn
 </div>
 
 </div>
+
 </section>
 
 <footer>
-<p>© 2026 Dania Anees</p>
+
+<p>
+© 2026 Dania Anees — Building Impact Through Leadership, Diplomacy & Youth Empowerment
+</p>
+
 </footer>
 
 </body>
